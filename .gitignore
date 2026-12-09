@@ -1,0 +1,9 @@
+.state/
+__pycache__/
+*.pyc
+.env
+evals/reports/
+mlruns/
+.venv/
+*.egg-info/
+build/
